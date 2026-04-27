@@ -5,6 +5,20 @@ A 4-page interactive Power BI dashboard analyzing 512,000+ Medicare claims acros
 ## Live Dashboard
 [View on Power BI Service](https://app.powerbi.com/groups/me/reports/cd1b5b5d-ce4a-4b8e-a9df-db696f14d270/fe9d90e6480d6396d5a8?experience=power-bi)
 
+## Screenshots
+
+### Landing Page
+![Landing Page](screenshots/01_landing_page.png)
+
+### Executive Overview
+![Executive Overview](screenshots/02_executive_overview.png)
+
+### Provider Analysis
+![Provider Analysis](screenshots/03_provider_analysis.png)
+
+### Service Analysis
+![Service Analysis](screenshots/04_service_analysis.png)
+
 ## Dashboard Pages
 - Overview - Landing page with key stats and insights
 - Executive Overview - 5 KPI cards, payments by provider type, place of service breakdown
